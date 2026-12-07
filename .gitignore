@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Environments and editors
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data and generated features
+data/raw/*
+data/processed/*
+data/cache/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/cache/.gitkeep
+
+# Generated outputs and checkpoints
+results/
+figures/
+*.pt
+*.pth
+*.ckpt
+*.log
+*.tmp
+.ipynb_checkpoints/
